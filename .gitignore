@@ -1,0 +1,19 @@
+@"
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
+"@ | Out-File -Encoding utf8 .\.gitignore
