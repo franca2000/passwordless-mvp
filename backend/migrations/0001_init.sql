@@ -1,0 +1,2 @@
+-- See the full SQL schema in the chat; keep this file for future DB migration.
+-- For now, the backend uses in-memory stores to keep the skeleton runnable without DB.
